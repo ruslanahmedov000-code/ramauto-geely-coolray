@@ -1,0 +1,8 @@
+# Не выкладывать: резервная копия содержит пароль точки доступа
+softap.conf*
+# Результаты диагностики
+diag/
+full/
+volume_status.txt
+hotspot_status.txt
+*.log
