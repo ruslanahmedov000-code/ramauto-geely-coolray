@@ -1,0 +1,525 @@
+--- a/smali_classes3/com/shilapi/xcertplay/hud/BydOutputSettings.smali
++++ b/smali_classes3/com/shilapi/xcertplay/hud/BydOutputSettings.smali
+@@ -646,35 +646,9 @@
+ .method public final batteryToIphoneActive(Landroid/content/Context;)Z
+     .locals 1
+ 
+-    const-string v0, "context"
+-
+-    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+-
+-    .line 73
+-    invoke-virtual {p0, p1}, Lcom/shilapi/xcertplay/hud/BydOutputSettings;->batteryToIphone(Landroid/content/Context;)Z
+-
+-    move-result v0
+-
+-    if-eqz v0, :cond_0
+-
+-    new-instance v0, Lcom/shilapi/xcertplay/hud/BydOutputSettings$$ExternalSyntheticLambda3;
+-
+-    invoke-direct {v0}, Lcom/shilapi/xcertplay/hud/BydOutputSettings$$ExternalSyntheticLambda3;-><init>()V
+-
+-    invoke-direct {p0, p1, v0}, Lcom/shilapi/xcertplay/hud/BydOutputSettings;->supportedInSelectedMode(Landroid/content/Context;Lkotlin/jvm/functions/Function1;)Z
+-
+-    move-result p0
+-
+-    if-eqz p0, :cond_0
+-
+-    const/4 p0, 0x1
+-
+-    return p0
+-
+-    :cond_0
+-    const/4 p0, 0x0
++    const/4 v0, 0x0
+ 
+-    return p0
++    return v0
+ .end method
+ 
+ .method public final carPlayCallControls(Landroid/content/Context;)Z
+@@ -1990,33 +1964,7 @@
+ .method public final wheelSpeedToIphoneActive(Landroid/content/Context;)Z
+     .locals 1
+ 
+-    const-string v0, "context"
+-
+-    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+-
+-    .line 93
+-    invoke-virtual {p0, p1}, Lcom/shilapi/xcertplay/hud/BydOutputSettings;->wheelSpeedToIphone(Landroid/content/Context;)Z
+-
+-    move-result v0
+-
+-    if-eqz v0, :cond_0
+-
+-    new-instance v0, Lcom/shilapi/xcertplay/hud/BydOutputSettings$$ExternalSyntheticLambda1;
+-
+-    invoke-direct {v0}, Lcom/shilapi/xcertplay/hud/BydOutputSettings$$ExternalSyntheticLambda1;-><init>()V
+-
+-    invoke-direct {p0, p1, v0}, Lcom/shilapi/xcertplay/hud/BydOutputSettings;->supportedInSelectedMode(Landroid/content/Context;Lkotlin/jvm/functions/Function1;)Z
+-
+-    move-result p0
+-
+-    if-eqz p0, :cond_0
+-
+-    const/4 p0, 0x1
+-
+-    return p0
+-
+-    :cond_0
+-    const/4 p0, 0x0
++    const/4 v0, 0x0
+ 
+-    return p0
++    return v0
+ .end method
+--- a/smali_classes3/com/shilapi/xcertplay/AirPlayPersistence.smali
++++ b/smali_classes3/com/shilapi/xcertplay/AirPlayPersistence.smali
+@@ -1444,39 +1444,8 @@
+ .method public final loadAdbClusterEnabled(Landroid/content/Context;)Z
+     .locals 1
+ 
+-    const-string v0, "context"
+-
+-    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+-
+-    .line 871
+-    invoke-virtual {p0, p1}, Lcom/shilapi/xcertplay/AirPlayPersistence;->loadClusterMapEnabled(Landroid/content/Context;)Z
+-
+-    move-result p0
+-
+     const/4 v0, 0x0
+ 
+-    if-eqz p0, :cond_0
+-
+-    .line 872
+-    const-string p0, "xcertplay_airplay"
+-
+-    invoke-virtual {p1, p0, v0}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+-
+-    move-result-object p0
+-
+-    const-string p1, "adb_cluster_activity_enabled"
+-
+-    invoke-interface {p0, p1, v0}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+-
+-    move-result p0
+-
+-    if-eqz p0, :cond_0
+-
+-    const/4 p0, 0x1
+-
+-    return p0
+-
+-    :cond_0
+     return v0
+ .end method
+ 
+@@ -2370,26 +2339,9 @@
+ .method public final loadClusterMapEnabled(Landroid/content/Context;)Z
+     .locals 1
+ 
+-    const-string p0, "context"
+-
+-    invoke-static {p1, p0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+-
+-    .line 869
+-    const-string p0, "xcertplay_airplay"
+-
+     const/4 v0, 0x0
+ 
+-    invoke-virtual {p1, p0, v0}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+-
+-    move-result-object p0
+-
+-    const-string p1, "cluster_map_enabled"
+-
+-    invoke-interface {p0, p1, v0}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+-
+-    move-result p0
+-
+-    return p0
++    return v0
+ .end method
+ 
+ .method public final loadClusterMapScalePercent(Landroid/content/Context;)I
+@@ -3984,35 +3936,9 @@
+ .method public final loadDiLink4ClusterRouteEnabled(Landroid/content/Context;)Z
+     .locals 1
+ 
+-    const-string v0, "context"
+-
+-    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+-
+-    .line 884
+-    invoke-virtual {p0, p1}, Lcom/shilapi/xcertplay/AirPlayPersistence;->loadAdbClusterEnabled(Landroid/content/Context;)Z
+-
+-    move-result v0
+-
+-    if-nez v0, :cond_1
+-
+-    invoke-virtual {p0, p1}, Lcom/shilapi/xcertplay/AirPlayPersistence;->loadLegacyClusterEnabled(Landroid/content/Context;)Z
+-
+-    move-result p0
+-
+-    if-eqz p0, :cond_0
+-
+-    goto :goto_0
+-
+-    :cond_0
+-    const/4 p0, 0x0
+-
+-    return p0
+-
+-    :cond_1
+-    :goto_0
+-    const/4 p0, 0x1
++    const/4 v0, 0x0
+ 
+-    return p0
++    return v0
+ .end method
+ 
+ .method public final loadDirectVideoOutput(Landroid/content/Context;)Z
+@@ -4693,66 +4619,17 @@
+ .method public final loadLegacyClusterEnabled(Landroid/content/Context;)Z
+     .locals 1
+ 
+-    const-string v0, "context"
+-
+-    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+-
+-    .line 886
+-    invoke-virtual {p0, p1}, Lcom/shilapi/xcertplay/AirPlayPersistence;->loadClusterMapEnabled(Landroid/content/Context;)Z
+-
+-    move-result p0
+-
+     const/4 v0, 0x0
+ 
+-    if-eqz p0, :cond_0
+-
+-    .line 887
+-    const-string p0, "xcertplay_airplay"
+-
+-    invoke-virtual {p1, p0, v0}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+-
+-    move-result-object p0
+-
+-    const-string p1, "platform21_cluster_enabled"
+-
+-    invoke-interface {p0, p1, v0}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+-
+-    move-result p0
+-
+-    if-eqz p0, :cond_0
+-
+-    const/4 p0, 0x1
+-
+-    return p0
+-
+-    :cond_0
+     return v0
+ .end method
+ 
+ .method public final loadLocationReportingEnabled(Landroid/content/Context;)Z
+     .locals 1
+ 
+-    const-string p0, "context"
+-
+-    invoke-static {p1, p0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+-
+-    .line 599
+-    const-string p0, "xcertplay_airplay"
+-
+     const/4 v0, 0x0
+ 
+-    invoke-virtual {p1, p0, v0}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+-
+-    move-result-object p0
+-
+-    .line 600
+-    const-string p1, "location_reporting_enabled"
+-
+-    invoke-interface {p0, p1, v0}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+-
+-    move-result p0
+-
+-    return p0
++    return v0
+ .end method
+ 
+ .method public final loadLockdownRecord(Landroid/content/Context;)Lcom/shilapi/xcertplay/transport/LockdownPairRecord;
+@@ -5522,7 +5399,7 @@
+     .line 698
+     const-string p1, "media_buffer_ms"
+ 
+-    const/16 v0, 0x12c
++    const/16 v0, 0x3e8
+ 
+     invoke-interface {p0, p1, v0}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+ 
+--- a/smali_classes3/com/shilapi/xcertplay/media/AmbientMusicController.smali
++++ b/smali_classes3/com/shilapi/xcertplay/media/AmbientMusicController.smali
+@@ -2730,92 +2730,17 @@
+ .end method
+ 
+ .method public final wantsBands$shared(J)Z
+-    .locals 2
++    .locals 1
+ 
+-    const-wide/16 v0, 0x0
++    const/4 v0, 0x0
+ 
+-    cmp-long v0, p1, v0
+-
+-    if-eqz v0, :cond_0
+-
+-    .line 123
+-    sget-object v0, Lcom/shilapi/xcertplay/media/AmbientMusicController;->activeRenderer:Ljava/util/concurrent/atomic/AtomicLong;
+-
+-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
+-
+-    move-result-wide v0
+-
+-    cmp-long p1, p1, v0
+-
+-    if-nez p1, :cond_0
+-
+-    invoke-direct {p0}, Lcom/shilapi/xcertplay/media/AmbientMusicController;->feeding()Z
+-
+-    move-result p0
+-
+-    if-eqz p0, :cond_0
+-
+-    const/4 p0, 0x1
+-
+-    return p0
+-
+-    :cond_0
+-    const/4 p0, 0x0
+-
+-    return p0
++    return v0
+ .end method
+ 
+ .method public final wantsPcm$shared(J)Z
+-    .locals 2
+-
+-    const-wide/16 v0, 0x0
+-
+-    cmp-long v0, p1, v0
+-
+-    if-eqz v0, :cond_2
+-
+-    .line 119
+-    sget-object v0, Lcom/shilapi/xcertplay/media/AmbientMusicController;->activeRenderer:Ljava/util/concurrent/atomic/AtomicLong;
+-
+-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
+-
+-    move-result-wide v0
+-
+-    cmp-long p1, p1, v0
+-
+-    if-nez p1, :cond_2
+-
+-    .line 120
+-    sget-object p1, Lcom/shilapi/xcertplay/media/AmbientMusicController;->settings:Lcom/shilapi/xcertplay/media/AmbientMusicSettings$Values;
+-
+-    invoke-virtual {p1}, Lcom/shilapi/xcertplay/media/AmbientMusicSettings$Values;->getEnabled()Z
+-
+-    move-result p1
+-
+-    if-eqz p1, :cond_0
+-
+-    sget-object p1, Lcom/shilapi/xcertplay/media/AmbientMusicController;->settings:Lcom/shilapi/xcertplay/media/AmbientMusicSettings$Values;
+-
+-    invoke-virtual {p1}, Lcom/shilapi/xcertplay/media/AmbientMusicSettings$Values;->getMusic()Z
+-
+-    move-result p1
+-
+-    if-nez p1, :cond_1
+-
+-    :cond_0
+-    invoke-direct {p0}, Lcom/shilapi/xcertplay/media/AmbientMusicController;->feeding()Z
+-
+-    move-result p0
+-
+-    if-eqz p0, :cond_2
+-
+-    :cond_1
+-    const/4 p0, 0x1
+-
+-    return p0
++    .locals 1
+ 
+-    :cond_2
+-    const/4 p0, 0x0
++    const/4 v0, 0x0
+ 
+-    return p0
++    return v0
+ .end method
+--- a/smali_classes3/com/shilapi/xcertplay/EcarxWheelSpeed.smali
++++ b/smali_classes3/com/shilapi/xcertplay/EcarxWheelSpeed.smali
+@@ -1114,138 +1114,15 @@
+ .method public final present()Z
+     .locals 1
+ 
+-    .line 64
+-    :try_start_0
+-    sget-object v0, Lkotlin/Result;->Companion:Lkotlin/Result$Companion;
+-
+-    check-cast p0, Lcom/shilapi/xcertplay/EcarxWheelSpeed;
+-
+-    const-string p0, "com.ecarx.xui.adaptapi.car.Car"
+-
+-    invoke-static {p0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+-
+-    const-string p0, "com.ecarx.xui.adaptapi.car.sensor.ISensor"
+-
+-    invoke-static {p0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+-
+-    move-result-object p0
+-
+-    invoke-static {p0}, Lkotlin/Result;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+-
+-    move-result-object p0
+-    :try_end_0
+-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+-
+-    goto :goto_0
+-
+-    :catchall_0
+-    move-exception p0
+-
+-    sget-object v0, Lkotlin/Result;->Companion:Lkotlin/Result$Companion;
+-
+-    invoke-static {p0}, Lkotlin/ResultKt;->createFailure(Ljava/lang/Throwable;)Ljava/lang/Object;
+-
+-    move-result-object p0
+-
+-    invoke-static {p0}, Lkotlin/Result;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+-
+-    move-result-object p0
+-
+-    :goto_0
+-    invoke-static {p0}, Lkotlin/Result;->isSuccess-impl(Ljava/lang/Object;)Z
+-
+-    move-result p0
+-
+-    return p0
+-.end method
+-
+-.method public declared-synchronized start()V
+-    .locals 8
+-
+-    monitor-enter p0
+-
+-    .line 70
+-    :try_start_0
+-    sget-object v0, Lcom/shilapi/xcertplay/EcarxWheelSpeed;->executor:Ljava/util/concurrent/ScheduledExecutorService;
+-    :try_end_0
+-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+-
+-    if-eqz v0, :cond_0
+-
+-    monitor-exit p0
+-
+-    return-void
+-
+-    .line 71
+-    :cond_0
+-    :try_start_1
+-    sget-object v0, Lcom/shilapi/xcertplay/EcarxWheelSpeed;->samples:Ljava/util/ArrayList;
+-
+-    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
+-
+     const/4 v0, 0x0
+ 
+-    .line 72
+-    sput-object v0, Lcom/shilapi/xcertplay/EcarxWheelSpeed;->gear:Lcom/shilapi/xcertplay/transport/VehicleGear;
+-
+-    const/4 v0, 0x0
+-
+-    .line 73
+-    sput v0, Lcom/shilapi/xcertplay/EcarxWheelSpeed;->reads:I
+-
+-    .line 74
+-    sput-boolean v0, Lcom/shilapi/xcertplay/EcarxWheelSpeed;->firstSampleLogged:Z
+-
+-    .line 75
+-    new-instance v0, Lcom/shilapi/xcertplay/EcarxWheelSpeed$$ExternalSyntheticLambda0;
+-
+-    invoke-direct {v0}, Lcom/shilapi/xcertplay/EcarxWheelSpeed$$ExternalSyntheticLambda0;-><init>()V
+-
+-    invoke-static {v0}, Ljava/util/concurrent/Executors;->newSingleThreadScheduledExecutor(Ljava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ScheduledExecutorService;
+-
+-    move-result-object v1
+-
+-    .line 77
+-    sget-object v0, Lcom/shilapi/xcertplay/EcarxWheelSpeed;->INSTANCE:Lcom/shilapi/xcertplay/EcarxWheelSpeed;
+-
+-    new-instance v2, Lcom/shilapi/xcertplay/EcarxWheelSpeed$$ExternalSyntheticLambda1;
+-
+-    invoke-direct {v2, v0}, Lcom/shilapi/xcertplay/EcarxWheelSpeed$$ExternalSyntheticLambda1;-><init>(Lcom/shilapi/xcertplay/EcarxWheelSpeed;)V
+-
+-    sget-object v7, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+-
+-    const-wide/16 v3, 0x0
+-
+-    const-wide/16 v5, 0xfa
+-
+-    invoke-interface/range {v1 .. v7}, Ljava/util/concurrent/ScheduledExecutorService;->scheduleWithFixedDelay(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
+-
+-    .line 75
+-    sput-object v1, Lcom/shilapi/xcertplay/EcarxWheelSpeed;->executor:Ljava/util/concurrent/ScheduledExecutorService;
+-
+-    .line 78
+-    const-string v0, "DiPlay-EcarxSpeed"
+-
+-    const-string v1, "wheel speed started"
+-
+-    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+-    :try_end_1
+-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
++    return v0
++.end method
+ 
+-    .line 79
+-    monitor-exit p0
++.method public start()V
++    .locals 0
+ 
+     return-void
+-
+-    :catchall_0
+-    move-exception v0
+-
+-    :try_start_2
+-    monitor-exit p0
+-    :try_end_2
+-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+-
+-    throw v0
+ .end method
+ 
+ .method public status()Ljava/lang/String;
+--- a/AndroidManifest.xml
++++ b/AndroidManifest.xml
+@@ -100,13 +100,13 @@
+         <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density" android:exported="false" android:name="com.shilapi.xcertplay.CarPlayVideoActivity" android:theme="@style/Theme.Xcertplay"/>
+         <activity android:exported="false" android:name="com.shilapi.xcertplay.MainActivity" android:resizeableActivity="true" android:theme="@style/Theme.Xcertplay"/>
+         <activity android:exported="false" android:name="com.shilapi.xcertplay.ImageCropActivity" android:resizeableActivity="true" android:screenOrientation="fullSensor" android:theme="@style/Theme.Xcertplay"/>
+-        <receiver android:exported="false" android:label="@string/navigation_widget_label" android:name="com.shilapi.xcertplay.NavigationWidget">
++        <receiver android:enabled="false" android:exported="false" android:label="@string/navigation_widget_label" android:name="com.shilapi.xcertplay.NavigationWidget">
+             <intent-filter>
+                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+             </intent-filter>
+             <meta-data android:name="android.appwidget.provider" android:resource="@xml/navigation_widget_info"/>
+         </receiver>
+-        <service android:exported="true" android:name="com.shilapi.xcertplay.MapEmbedService">
++        <service android:enabled="false" android:exported="false" android:name="com.shilapi.xcertplay.MapEmbedService">
+             <intent-filter>
+                 <action android:name="com.shihab.diplay.action.EMBED_MAP"/>
+             </intent-filter>

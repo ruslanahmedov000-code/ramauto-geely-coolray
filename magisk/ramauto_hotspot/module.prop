@@ -1,0 +1,6 @@
+id=ramauto_hotspot
+name=RamAuto Hotspot AutoStart
+version=1.0
+versionCode=1
+author=Rus
+description=Turns on the car Wi-Fi hotspot (saved name/password/band) at boot and when the car wakes, so RamAuto can start CarPlay automatically. Never turns it off. Settings: su -c ramauto-hotspot

@@ -1,0 +1,19 @@
+#!/system/bin/sh
+# ramauto-hotspot           - show mode, hotspot interface and recent log
+# ramauto-hotspot always    - turn hotspot on at every start/wake (default)
+# ramauto-hotspot no_wifi   - same, but skip while the unit is connected to a Wi-Fi network
+# ramauto-hotspot off       - do not turn it on automatically
+# ramauto-hotspot now       - turn it on right now
+DATA=/data/adb/ramauto_hotspot
+MODDIR=/data/adb/modules/ramauto_hotspot
+if [ "$(id -u)" != "0" ]; then echo "run as root: su -c ramauto-hotspot $*"; exit 1; fi
+mkdir -p $DATA
+case "$1" in
+  "") echo "mode: $(cat $DATA/mode 2>/dev/null || echo always)"
+      ip addr show ap0 2>/dev/null | grep -e "ap0:" -e "inet " || echo "ap0: not present (hotspot off)"
+      tail -n 8 $DATA/hotspot.log 2>/dev/null ;;
+  always|no_wifi|off) echo "$1" > $DATA/mode; echo "mode set to $1" ;;
+  now) CLASSPATH=$MODDIR/hotspot.dex app_process /system/bin ru.ramauto.HotspotKeeper $DATA/mode $DATA/hotspot.log once
+       tail -n 3 $DATA/hotspot.log ;;
+  *) echo "usage: ramauto-hotspot [always|no_wifi|off|now]"; exit 1 ;;
+esac

@@ -1,0 +1,6 @@
+id=ramauto_boost
+name=RamAuto CarPlay Boost
+version=1.0
+versionCode=1
+author=Rus
+description=Keeps RamAuto (CarPlay) alive in background, pre-grants its permissions and removes it from battery restrictions. Does not modify /system.
